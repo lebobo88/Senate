@@ -1,0 +1,6 @@
+{
+  "name": "senate-local",
+  "owner": {"name": "lebobo88"},
+  "description": "Local marketplace for the Senate canonical Claude plugin.",
+  "plugins": [{"name": "senate", "source": "./plugins/senate"}]
+}
