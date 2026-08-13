@@ -21,7 +21,7 @@ applications:
 
 ## 1. The roster and authority model
 
-Twelve jurists, defined in `.claude/agents/` and indexed in `heads.yaml`:
+Twelve jurists, defined in `plugins/senate/agents/` and indexed in `heads.yaml`:
 
 | Slug | Mythic | Authority | May it block an opinion? |
 |---|---|---|---|

@@ -26,21 +26,21 @@ agents:
     role: "General Counsel — Crew Lead"
     authority: gatekeeper
     model_tier: opus
-    agent_file: .claude/agents/general-counsel.md
+    agent_file: plugins/senate/agents/general-counsel.md
 
   - slug: contract-counsel
     mythic: Gaius
     role: "Contracts & Commercial Counsel"
     authority: execute
     model_tier: sonnet
-    agent_file: .claude/agents/contract-counsel.md
+    agent_file: plugins/senate/agents/contract-counsel.md
 
   - slug: regulatory-counsel
     mythic: Ulpian
     role: "Regulatory & Compliance Counsel"
     authority: execute
     model_tier: sonnet
-    agent_file: .claude/agents/regulatory-counsel.md
+    agent_file: plugins/senate/agents/regulatory-counsel.md
 
   - slug: privacy-counsel
     mythic: Angerona
@@ -49,35 +49,35 @@ agents:
     model_tier: sonnet
     hitl_trigger: true
     notes: "HITL on cross-border transfer risk, DPIA-required processing, or breach scenarios."
-    agent_file: .claude/agents/privacy-counsel.md
+    agent_file: plugins/senate/agents/privacy-counsel.md
 
   - slug: ip-counsel
     mythic: Minerva
     role: "Intellectual Property Counsel"
     authority: gatekeeper
     model_tier: sonnet
-    agent_file: .claude/agents/ip-counsel.md
+    agent_file: plugins/senate/agents/ip-counsel.md
 
   - slug: mna-counsel
     mythic: Scaevola
     role: "M&A & Transactions Counsel"
     authority: execute
     model_tier: sonnet
-    agent_file: .claude/agents/mna-counsel.md
+    agent_file: plugins/senate/agents/mna-counsel.md
 
   - slug: litigation-counsel
     mythic: Cicero
     role: "Litigation & Disputes Counsel"
     authority: execute
     model_tier: sonnet
-    agent_file: .claude/agents/litigation-counsel.md
+    agent_file: plugins/senate/agents/litigation-counsel.md
 
   - slug: governance-counsel
     mythic: Cato
     role: "Corporate Governance & Board Counsel"
     authority: advisory
     model_tier: sonnet
-    agent_file: .claude/agents/governance-counsel.md
+    agent_file: plugins/senate/agents/governance-counsel.md
 
   - slug: citation-verifier
     mythic: Tribonian
@@ -86,7 +86,7 @@ agents:
     model_tier: sonnet
     hitl_trigger: true
     notes: "HITL on any fabricated-authority finding (Table III breach)."
-    agent_file: .claude/agents/citation-verifier.md
+    agent_file: plugins/senate/agents/citation-verifier.md
 
   # Consilium (junior counsel)
   - slug: employment-counsel
@@ -95,7 +95,7 @@ agents:
     role: "Employment & Labor Counsel"
     authority: execute
     model_tier: sonnet
-    agent_file: .claude/agents/employment-counsel.md
+    agent_file: plugins/senate/agents/employment-counsel.md
 
   - slug: tax-counsel
     mythic: Modestinus
@@ -103,7 +103,7 @@ agents:
     role: "Tax Counsel (deal structures)"
     authority: advisory
     model_tier: sonnet
-    agent_file: .claude/agents/tax-counsel.md
+    agent_file: plugins/senate/agents/tax-counsel.md
 
   - slug: export-controls
     mythic: Janus
@@ -113,7 +113,7 @@ agents:
     model_tier: sonnet
     hitl_trigger: true
     notes: "HITL on any sanctions/export-control exposure."
-    agent_file: .claude/agents/export-controls.md
+    agent_file: plugins/senate/agents/export-controls.md
 
 tools:
   - name: eights-memory
