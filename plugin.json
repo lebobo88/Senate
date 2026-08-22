@@ -1,0 +1,11 @@
+{
+  "name": "senate",
+  "description": "Senate Legal Wing — Twelve Jurists, The Curia Crown & The Twelve Tables",
+  "version": "1.0.0",
+  "strict": false,
+  "agents": ".claude/agents",
+  "skills": ".claude/skills",
+  "commands": ".claude/commands",
+  "rubrics": ".claude/rubrics",
+  "hooks": "hooks.json"
+}
